@@ -32,7 +32,7 @@ const footerLocations = [
 
 export default function Footer() {
   return (
-    <footer className="bg-midnight text-snow/60 py-16 md:py-20">
+    <footer className="bg-midnight text-snow/60 pt-16 pb-24 md:py-20">
       <div className="mx-auto max-w-7xl px-6 md:px-12 lg:px-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-8 mb-16">
           {/* Brand */}
@@ -151,10 +151,23 @@ export default function Footer() {
         </div>
 
         {/* Bottom bar */}
-        <div className="border-t border-snow/10 pt-8 flex flex-col md:flex-row justify-center items-center gap-4">
-          <p className="text-xs text-snow/30" suppressHydrationWarning>
+        <div className="border-t border-snow/10 pt-8 flex flex-col md:flex-row justify-center items-center gap-2 md:gap-5 text-center">
+          <p className="text-xs text-balance" suppressHydrationWarning>
             © {new Date().getFullYear()} Adapt Physiotherapy. All rights reserved.
           </p>
+          <span className="inline-flex items-center gap-1.5 whitespace-nowrap text-xs">
+            Website by
+            <a href="https://www.ghostmade.in" target="_blank" rel="noopener noreferrer" className="ghostmade-credit inline-flex min-h-6 items-center gap-1 font-semibold transition-colors hover:text-snow focus-visible:text-snow focus-visible:underline underline-offset-4">
+              <svg aria-hidden="true" width="14" height="14" viewBox="0 0 44 44">
+                <path fill="currentColor" d="M2.3 36.2V22.1C2.3 10.6 10 2.4 22 2.4s19.7 8.4 19.7 19.7v14.4c0 4-3.3 6-6.6 3.8l-3.8-2.6c-1.7-1.2-3.1-1.1-4.8.1l-2 1.6c-1.9 1.5-3.4 1.6-5.4.1l-2.5-1.9c-1.4-1.1-2.9-1.2-4.6-.1l-3.3 2.4c-3.7 2.7-6.4.1-6.4-3.7Z"/>
+                <g className="ghostmade-eyes" fill="var(--color-midnight)">
+                  <rect x="15" y="14" width="5.5" height="11.6" rx="2.75"/>
+                  <rect x="27" y="14" width="5.5" height="11.6" rx="2.75"/>
+                </g>
+              </svg>
+              Ghostmade
+            </a>
+          </span>
         </div>
       </div>
     </footer>

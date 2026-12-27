@@ -150,3 +150,24 @@ body {
     scroll-behavior: auto;
   }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .ghostmade-credit > svg {
+    transition: transform .45s cubic-bezier(.17, .96, .28, 1.22);
+  }
+  .ghostmade-eyes {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+  .ghostmade-credit:is(:hover, :focus-visible) > svg {
+    transform: rotate(-13deg) translateY(-.06em);
+  }
+  .ghostmade-credit:is(:hover, :focus-visible) .ghostmade-eyes {
+    animation: ghostmade-blink .65s;
+  }
+}
+
+@keyframes ghostmade-blink {
+  0%, 100% { transform: scaleY(1); }
+  30% { transform: scaleY(.08); }
+}
